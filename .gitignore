@@ -1,0 +1,12 @@
+# 运行时生成的文件，不入库
+*.pdf
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.synctex.gz
+
+# Python
+__pycache__/
+*.pyc
